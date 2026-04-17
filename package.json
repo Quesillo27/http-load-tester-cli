@@ -1,0 +1,22 @@
+{
+  "name": "http-load-tester-cli",
+  "version": "1.0.0",
+  "description": "CLI para pruebas de carga HTTP con métricas p50/p95/p99 y reporte HTML",
+  "main": "src/index.js",
+  "bin": {
+    "loadtest": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": ["load-testing", "http", "benchmark", "cli", "performance"],
+  "license": "MIT"
+}
